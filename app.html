@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recados Benidorm · App</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23d93a26'/%3E%3Cpath d='M9 20 20 10l11 10v11H9z' fill='%23fff'/%3E%3Cpath d='M16 31v-7h8v7' fill='%23d93a26'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="index.html" aria-label="Recados Benidorm, inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#d93a26"/><path d="M9 20 20 10l11 10v11H9z" fill="#fff"/><path d="M16 31v-7h8v7" fill="#d93a26"/></svg>
+      Recados <span>Benidorm</span>
+    </a>
+    <nav class="tabs" aria-label="Tipo de usuario">
+      <a href="#cliente" data-rol="cliente">Cliente</a>
+      <a href="#ayudante" data-rol="ayudante">Ayudante</a>
+      <a href="#coordinador" data-rol="coordinador">Coordinador</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div id="banner-demo" class="aviso demo hide" role="note">
+    Modo demo: los datos se guardan solo en este navegador.
+    Abre otra pestaña como ayudante para ver cómo llega el aviso.
+    <button class="btn peq sec" data-action="demo-reset" style="margin-top:8px">Empezar de cero</button>
+  </div>
+  <div id="vista" aria-live="polite"></div>
+</main>
+
+<div id="toast" class="toast hide" role="status" aria-live="assertive"></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Recados Benidorm</title>
+<meta name="description" content="Recados a domicilio en Benidorm para personas a las que les cuesta salir de casa: compra, farmacia, Correos y gestiones.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Figtree:wght@400;600;700;800&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23d93a26'/%3E%3Cpath d='M9 20 20 10l11 10v11H9z' fill='%23fff'/%3E%3Cpath d='M16 31v-7h8v7' fill='%23d93a26'/%3E%3C/svg%3E">
+</head>
+<body>
+<header class="top">
+  <div class="wrap" style="max-width:1240px">
+    <a class="logo" href="index.html" aria-label="Recados Benidorm, inicio">
+      <svg viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#d93a26"/><path d="M9 20 20 10l11 10v11H9z" fill="#fff"/><path d="M16 31v-7h8v7" fill="#d93a26"/></svg>
+      Recados <span>Benidorm</span>
+    </a>
+    <a class="btn peq sec" href="#ayudantes">Ser ayudante</a>
+    <a class="btn peq" href="app.html#cliente">Pedir recado</a>
+  </div>
+</header>
+
+<main>
+  <!-- Bloque principal: cliente -->
+  <section class="hero-split">
+    <div class="in">
+      <div class="lado">
+        <h1 class="mega">Tus recados,<br>sin salir<br>de casa.</h1>
+        <p class="lead">Compra, farmacia, Correos o papeles. Una persona de Benidorm lo hace por ti y le pagas al terminar.</p>
+
+        <form class="tarjeta-form" action="app.html" method="get" id="f-rapido">
+          <h2>Pide tu recado en 1 minuto</h2>
+          <label for="h-tipo">¿Qué necesitas?</label>
+          <select id="h-tipo" name="tipo">
+            <option value="compra">🛒 Compra</option>
+            <option value="farmacia">💊 Farmacia</option>
+            <option value="correos">📦 Correos y paquetes</option>
+            <option value="gestion">📄 Papeles y gestiones</option>
+            <option value="acompanar">🤝 Acompañar (médico, paseo)</option>
+            <option value="otro">✳️ Otra cosa</option>
+          </select>
+          <label for="h-tel">Tu teléfono</label>
+          <div class="fila2">
+            <input value="+34 (ES)" readonly aria-label="Prefijo de España" tabindex="-1">
+            <input id="h-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="Número de teléfono" maxlength="20">
+          </div>
+          <p class="legal">Solo usamos tu teléfono para que el ayudante te llame por este recado.</p>
+          <div class="acciones"><button class="btn" type="submit">Continuar</button></div>
+        </form>
+      </div>
+
+      <div class="escena" aria-hidden="true">
+        <div>
+          <div class="movil">
+            <div class="pantalla">
+              <div class="isla"></div>
+              <div class="mapa">
+                <div class="cifra">Farmacia<small>a 6 min de ti</small></div>
+                <div class="pin"></div>
+              </div>
+              <div class="hoja">
+                <b>Tu recado</b>
+                <div class="linea"><span>Ayudante</span><strong>Lucía</strong></div>
+                <div class="linea"><span>Estado</span><strong>De camino</strong></div>
+                <div class="boton">📞 Llamar</div>
+              </div>
+            </div>
+          </div>
+          <div class="flotante">
+            <div class="t"><span>🔔 Recado aceptado</span><span>2 de 3</span></div>
+            <div class="barra"><i></i></div>
+          </div>
+          <p class="nota-escena">Imagen ilustrativa de la app.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion">
+    <h2>Así de fácil</h2>
+    <ol class="pasos-home">
+      <li><b>Pides el recado.</b><br>Dices qué necesitas, cuándo y dónde vives.</li>
+      <li><b>Avisamos a los ayudantes.</b><br>Les llega el aviso a todos a la vez.</li>
+      <li><b>Uno lo acepta y te llama.</b><br>Ves en la app quién va a hacerlo.</li>
+      <li><b>Te lo hace y le pagas.</b><br>Lo comprado con ticket, más el servicio. Efectivo o Bizum.</li>
+    </ol>
+
+    <!-- Bloque ayudantes -->
+    <div class="banda" id="ayudantes">
+      <h2>Gana dinero extra haciendo recados en Benidorm.</h2>
+      <p>Tú eliges qué recados aceptas y cuándo. Cobras al terminar cada uno.</p>
+      <div class="fila">
+        <a class="btn" href="app.html#ayudante">Regístrate como ayudante</a>
+      </div>
+    </div>
+
+    <h2>Entrar en la app</h2>
+    <div class="roles">
+      <a class="btn" href="app.html#cliente">👵 Soy cliente<small>Quiero pedir un recado</small></a>
+      <a class="btn sec" href="app.html#cliente/mis">📋 Ver mis recados<small>Cómo va lo que he pedido</small></a>
+      <a class="btn sec" href="app.html#ayudante">🚶 Soy ayudante<small>Quiero hacer recados y cobrar</small></a>
+      <a class="btn sec" href="app.html#coordinador">🗂️ Soy coordinador<small>Organizo recados y ayudantes</small></a>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>Recados Benidorm. Hecho para que pedir ayuda sea fácil.</p>
+</footer>
+
+<script>
+  // Pasa tipo y teléfono a la app
+  document.getElementById("f-rapido").addEventListener("submit", function (e) {
+    e.preventDefault();
+    var tipo = this.tipo.value, tel = this.tel.value.trim();
+    location.href = "app.html?tipo=" + encodeURIComponent(tipo) + (tel ? "&tel=" + encodeURIComponent(tel) : "") + "#cliente";
+  });
+</script>
+</body>
+</html>
