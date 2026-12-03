@@ -1,5 +1,7 @@
 # Recados Benidorm
 
+Web publicada: https://ediyandier-dev.github.io/benirider/
+
 App web para pedir recados a domicilio en Benidorm, pensada para personas a las que les cuesta salir de casa.
 
 **Cómo funciona:** el cliente pide un recado → todos los ayudantes aprobados reciben el aviso → el primero que lo acepta lo hace → cobra al terminar (ticket + servicio, en efectivo, Bizum o tarjeta).
